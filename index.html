@@ -5414,9 +5414,9 @@ render();
    Carteiras, compras, sorteios e NETTRACE seguem locais — NÃO há estoque compartilhado aqui. */
 (function () {
     'use strict';
-    const URL = 'https://mmkpszyxoenchajdhrof.supabase.co', KEY = 'sb_publishable_RBsJ992hiwq4tAyau_hPog_kKkzCbdX';
-    /* Supabase da campanha PAUSADO até a mesa começar. Para religar: retome o projeto e troque para false. */
-    const OFFLINE = true;
+    const URL = 'https://phobia-api.vercel.app', KEY = 'sb_publishable_RBsJ992hiwq4tAyau_hPog_kKkzCbdX';
+    /* Banco da campanha: phobia-api (Vercel + Neon), no lugar do Supabase. Para fechar o caixa, troque para true. */
+    const OFFLINE = false;
     let client = null, revision = 0, loading = false, live = false;
     const chip = document.createElement('div');
     chip.id = 'tanakaOnlineStatus';
